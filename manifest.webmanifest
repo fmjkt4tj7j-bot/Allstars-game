@@ -1,0 +1,12 @@
+{
+  "name": "ALLSTARS — Collect Build Compete",
+  "short_name": "ALLSTARS",
+  "description": "Collectionne des cartes fictives et joue dans trois championnats.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080d20",
+  "theme_color": "#080d20",
+  "orientation": "portrait",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

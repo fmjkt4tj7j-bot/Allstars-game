@@ -1,0 +1,20 @@
+ALLSTARS — prototype web installable
+
+Contenu :
+- index.html : jeu de démonstration
+- manifest.webmanifest : métadonnées d'installation PWA
+- sw.js : cache de base pour chargement hors ligne
+- icon.svg : icône provisoire
+
+Pour tester :
+1. Héberger ce dossier sur un hébergement HTTPS (par exemple GitHub Pages, Netlify ou Vercel).
+2. Ouvrir l'adresse HTTPS dans Safari sur iPhone.
+3. Utiliser Partager > Sur l'écran d'accueil > Ajouter.
+
+Limites actuelles :
+- Les matchs sont simulés localement, pas multijoueurs.
+- Les données sont stockées dans le navigateur de l'appareil.
+- Pas encore de comptes, synchronisation cloud, serveur de classement ni système anti-triche.
+- Les visuels et personnalités sont fictifs.
+
+Cette archive est un prototype front-end, pas un service publié.
